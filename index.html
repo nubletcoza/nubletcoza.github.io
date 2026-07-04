@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nublet — Know first. Regulatory & risk events from African government gazettes</title>
+<meta name="description" content="Liquidations, deregistrations, mining rights, tender awards and rule changes — extracted daily from official African government gazettes, delivered as alerts.">
+<style>
+  :root{--ink:#1a1d21;--soft:#5c6570;--paper:#fbfaf7;--card:#ffffff;--accent:#0f5132;--accent2:#d4a017;--line:#e5e1d8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0;border-bottom:1px solid var(--line)}
+  .logo{font-size:22px;font-weight:bold;letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  .hero{padding:72px 0 48px}
+  h1{font-size:44px;line-height:1.15;margin-bottom:18px}
+  .lede{font-size:19px;color:var(--soft);max-width:640px;margin-bottom:14px}
+  .kicker{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .cta{display:flex;gap:10px;margin:28px 0 8px;flex-wrap:wrap}
+  input[type=email]{font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:6px;min-width:280px;background:var(--card)}
+  button{font-family:Arial,Helvetica,sans-serif;font-size:15px;padding:12px 22px;background:var(--accent);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  button:hover{background:#0a3d24}
+  .note{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--soft)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{font-size:15px;color:var(--soft)}
+  ol.how{margin-left:20px;font-size:16px}
+  ol.how li{margin-bottom:10px}
+  .tiers .card strong{color:var(--accent)}
+  .price{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--accent2);font-weight:bold}
+  footer{padding:36px 0 48px;border-top:1px solid var(--line);font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--soft)}
+  footer a{color:var(--soft)}
+  .flash{display:none;font-family:Arial,sans-serif;font-size:14px;padding:10px 14px;border-radius:6px;margin-top:10px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">nublet<span>.</span></div></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="kicker">African regulatory &amp; risk intelligence</div>
+    <h1>Know first.</h1>
+    <p class="lede">African governments publish their legal life in gazettes: thousands of pages of scanned PDFs every week. Nublet reads all of it, every day — liquidations, deregistrations, mining rights, tender awards, rule changes — and tells you the moment something touches a company, sector or country you care about.</p>
+    <form class="cta" id="waitlist" action="#" method="post">
+      <input type="email" id="email" name="email" placeholder="you@company.com" required>
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="note">Early subscribers get 3 months of Pro free at launch. No spam — one email at launch, that's it.</p>
+    <p class="flash" id="flash"></p>
+  </div>
+
+  <section>
+    <h2>Who it's for</h2>
+    <div class="grid">
+      <div class="card"><h3>Compliance &amp; KYC teams</h3><p>A counterparty entering liquidation or business rescue appears in the gazette before it appears anywhere else. Watch names, get told same-day.</p></div>
+      <div class="card"><h3>Credit &amp; legal teams</h3><p>Deregistrations, name changes, insolvency and estate notices across jurisdictions — structured and searchable instead of buried in PDFs.</p></div>
+      <div class="card"><h3>Mining, energy &amp; infrastructure</h3><p>Prospecting and mining right applications and grants, environmental authorisations, and gazetted regulatory changes in your corridor.</p></div>
+      <div class="card"><h3>Researchers &amp; analysts</h3><p>A structured, historical event dataset built from primary sources, with the official document one click behind every record.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="how">
+      <li>We ingest gazettes daily from official government sources across African jurisdictions.</li>
+      <li>AI extraction turns each notice into a structured event — company, type, date, jurisdiction — with the source document one click away.</li>
+      <li>You get exactly what matches your watchlist: countries, topics, company names.</li>
+    </ol>
+  </section>
+
+  <section class="tiers">
+    <h2>Plans at launch</h2>
+    <div class="grid">
+      <div class="card"><h3>Digest</h3><p class="price">FREE</p><p>Weekly email with headline events per country.</p></div>
+      <div class="card"><h3>Pro</h3><p class="price">FROM $29/MO</p><p>Real-time alerts, company name-watch, full event feed and search.</p></div>
+      <div class="card"><h3>API &amp; Data</h3><p class="price">FROM $199/MO</p><p>Programmatic access, historical archive, bulk export.</p></div>
+    </div>
+    <p class="note" style="margin-top:12px">Launching with South Africa plus four further jurisdictions; coverage grows monthly.</p>
+  </section>
+
+  <footer>
+    <p>Built from official government sources. Every event links to the source gazette.</p>
+    <p style="margin-top:6px">Nublet is a South African company · <a href="mailto:hello@nublet.co.za">hello@nublet.co.za</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refunds.html">Refunds</a></p>
+  </footer>
+</main>
+
+<script>
+/* Waitlist endpoint is injected at deploy (API Gateway URL). Until then, mailto fallback. */
+var WAITLIST_ENDPOINT = "https://mfxlg3vv5lxapv2ee5g5lxkrhu0flbfy.lambda-url.eu-west-1.on.aws/"; /* nublet stack, deployed 2026-07-04 */
+document.getElementById('waitlist').addEventListener('submit', function(e){
+  e.preventDefault();
+  var email = document.getElementById('email').value;
+  var flash = document.getElementById('flash');
+  if (WAITLIST_ENDPOINT) {
+    fetch(WAITLIST_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:email})})
+      .then(function(r){ if(!r.ok) throw new Error();
+        flash.style.display='block'; flash.style.background='#e7f4ec'; flash.style.color='#0f5132';
+        flash.textContent='You are on the list. We will email you once, at launch.'; })
+      .catch(function(){ flash.style.display='block'; flash.style.background='#fdecea'; flash.style.color='#842029';
+        flash.textContent='Something went wrong — email hello@nublet.co.za and we will add you manually.'; });
+  } else {
+    window.location.href = 'mailto:hello@nublet.co.za?subject=Nublet%20waitlist&body=Please%20add%20' + encodeURIComponent(email) + '%20to%20the%20waitlist.';
+  }
+});
+</script>
+</body>
+</html>
